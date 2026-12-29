@@ -1,0 +1,149 @@
+{
+ "diperbarui": "2026-12-29",
+ "acara": [
+  {
+   "id": "2026-12-31-countdown-on-the-green",
+   "nama": "Countdown on the Green",
+   "mulai": "2026-12-31",
+   "selesai": "2026-12-31",
+   "jam": "",
+   "tempat": "Eagle Golf Cirebon",
+   "daerah": "Cirebon",
+   "jenis": "Tahun baru",
+   "harga": "Perlu reservasi",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/countdown-on-the-green/"
+   },
+   "dicek": "2026-12-29"
+  },
+  {
+   "id": "2026-12-31-gebyar-budaya-nusantara",
+   "nama": "Gebyar Budaya Nusantara",
+   "mulai": "2026-12-31",
+   "selesai": "2026-12-31",
+   "jam": "19.15",
+   "tempat": "Alun-alun Sangkala Buana, Keraton Kasepuhan",
+   "daerah": "Cirebon",
+   "jenis": "Budaya",
+   "harga": "",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/gebyar-budaya-nusantara/"
+   },
+   "dicek": "2026-12-29"
+  },
+  {
+   "id": "2026-12-31-glowphoria-new-year-2027",
+   "nama": "Glowphoria New Year 2027",
+   "mulai": "2026-12-31",
+   "selesai": "2026-12-31",
+   "jam": "18.30",
+   "tempat": "Ono’s Hotel, Jl. Siliwangi 72",
+   "daerah": "Cirebon",
+   "jenis": "Tahun baru",
+   "harga": "Gratis",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/grill-and-thrill-glowphoria-new-year-2027-vol-2-at-onos-hotel-cirebon/"
+   },
+   "dicek": "2026-12-29"
+  },
+  {
+   "id": "2026-12-31-pasar-malam-aston",
+   "nama": "Pasar Malam Aston",
+   "mulai": "2026-12-31",
+   "selesai": "2026-12-31",
+   "jam": "19.00",
+   "tempat": "Aston Cirebon, Sapphire Ballroom",
+   "daerah": "Cirebon",
+   "jenis": "Tahun baru",
+   "harga": "Perlu reservasi",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/pasar-malam-aston-cirebon/"
+   },
+   "dicek": "2026-12-29"
+  },
+  {
+   "id": "2026-12-31-play-it-back",
+   "nama": "Play It Back",
+   "mulai": "2026-12-31",
+   "selesai": "2026-12-31",
+   "jam": "",
+   "tempat": "Osmosis Cirebon",
+   "daerah": "Cirebon",
+   "jenis": "Musik",
+   "harga": "Perlu reservasi",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/play-it-back/"
+   },
+   "dicek": "2026-12-29"
+  },
+  {
+   "id": "2027-01-08-festival-satset-lemahabang",
+   "nama": "Festival Satset Lemahabang",
+   "mulai": "2027-01-08",
+   "selesai": "2027-01-09",
+   "jam": "10.00",
+   "tempat": "Kantor Kecamatan Lemahabang",
+   "daerah": "Cirebon",
+   "jenis": "Anak",
+   "harga": "Gratis",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/festival-satset-lemahabang/"
+   },
+   "dicek": "2026-12-29"
+  },
+  {
+   "id": "2027-01-10-mcdonalds-kartini-fun-run-5k",
+   "nama": "McDonald’s Kartini Fun Run 5K",
+   "mulai": "2027-01-10",
+   "selesai": "2027-01-10",
+   "jam": "",
+   "tempat": "McDonald’s Kartini Cirebon",
+   "daerah": "Cirebon",
+   "jenis": "Olahraga",
+   "harga": "Rp200.000",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/mcdonalds-kartini-fun-run-5k/"
+   },
+   "dicek": "2026-12-29"
+  },
+  {
+   "id": "2027-01-10-yoga-bersama-coach-marina",
+   "nama": "Yoga bersama Coach Marina",
+   "mulai": "2027-01-10",
+   "selesai": "2027-01-10",
+   "jam": "07.00",
+   "tempat": "Fitcentrum CitraLand Cirebon",
+   "daerah": "Cirebon",
+   "jenis": "Olahraga",
+   "harga": "Rp85.000",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/yoga-with-coach-marina/"
+   },
+   "dicek": "2026-12-29"
+  },
+  {
+   "id": "2027-01-15-royal-rackets-club",
+   "nama": "Royal Rackets Club",
+   "mulai": "2027-01-15",
+   "selesai": "2027-01-17",
+   "jam": "",
+   "tempat": "Padelnis Cirebon",
+   "daerah": "Cirebon",
+   "jenis": "Olahraga",
+   "harga": "",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/royal-rackets-club/"
+   },
+   "dicek": "2026-12-29"
+  }
+ ]
+}

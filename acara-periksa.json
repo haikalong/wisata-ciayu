@@ -1,0 +1,90 @@
+{
+ "menunggu": [
+  {
+   "id": "2026-12-31-malam-tahun-baru-10-band-lokal",
+   "nama": "Malam tahun baru 10 band lokal",
+   "mulai": "2026-12-31",
+   "selesai": "2026-12-31",
+   "jam": "",
+   "tempat": "Metland Smara Hotel, Kertajati",
+   "daerah": "Majalengka",
+   "jenis": "Musik",
+   "harga": "",
+   "sumber": {
+    "nama": "Fokus Jabar",
+    "url": "https://fokusjabar.id/2026/12/29/10-band-lokal-siap-guncang-malam-tahun-baru-2027-di-kertajati/"
+   },
+   "dicek": "2026-12-29",
+   "alasan": "Halaman sumber menolak dibuka, isinya hanya terbaca dari ringkasan pencarian."
+  },
+  {
+   "id": "2027-01-29-ruang-berpesta",
+   "nama": "Ruang Berpesta",
+   "mulai": "2027-01-29",
+   "selesai": "2027-01-29",
+   "jam": "15.00",
+   "tempat": "Grage City, Cirebon",
+   "daerah": "Cirebon",
+   "jenis": "Musik",
+   "harga": "Mulai Rp115.000",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/ruang-berpesta/"
+   },
+   "dicek": "2026-12-29",
+   "alasan": "Lokasi berbeda: Agenda Cirebon menulis Grage City Hub, Infokonser menulis Grage City Mall."
+  },
+  {
+   "id": "2027-01-30-saturday-with-prima-90s",
+   "nama": "Saturday with Prima 90’s",
+   "mulai": "2027-01-30",
+   "selesai": "2027-01-30",
+   "jam": "17.00",
+   "tempat": "Politeknik Pariwisata Prima, Jl. Perjuangan 18",
+   "daerah": "Cirebon",
+   "jenis": "Musik",
+   "harga": "Rp30.000",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/saturday-with-prima-90s/"
+   },
+   "dicek": "2026-12-29",
+   "alasan": "Halaman yang sama memuat dua tanggal: 30 Desember 2026 dan 30 Januari 2027."
+  },
+  {
+   "id": "2027-01-31-pestasic-cirebon",
+   "nama": "Pestasic Cirebon",
+   "mulai": "2027-01-31",
+   "selesai": "2027-01-31",
+   "jam": "",
+   "tempat": "Cirebon, lokasi belum pasti",
+   "daerah": "Cirebon",
+   "jenis": "Musik",
+   "harga": "Mulai Rp50.000",
+   "sumber": {
+    "nama": "Infokonser",
+    "url": "https://infokonser.id/konser/kota/kota-cirebon"
+   },
+   "dicek": "2026-12-29",
+   "alasan": "Lokasi belum pasti."
+  },
+  {
+   "id": "2027-04-04-euphoria-life-festival-2027",
+   "nama": "Euphoria Life Festival 2027",
+   "mulai": "2027-04-04",
+   "selesai": "2027-04-04",
+   "jam": "",
+   "tempat": "Cirebon, lokasi belum diumumkan",
+   "daerah": "Cirebon",
+   "jenis": "Musik",
+   "harga": "Mulai Rp100.000",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/euphoria-life-festival-2027/"
+   },
+   "dicek": "2026-12-29",
+   "alasan": "Lokasi belum diumumkan, baru disebut di Cirebon."
+  }
+ ],
+ "ditolak": []
+}

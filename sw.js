@@ -1,6 +1,6 @@
 // Selalu ambil versi terbaru; salinan tersimpan hanya dipakai saat tidak ada jaringan.
-const SIMPANAN = "ciayu-1";
-const BERKAS = ["./", "style.css", "app.js", "data.js", "vendor/leaflet.js", "vendor/leaflet.css", "manifest.webmanifest", "ikon/192.png"];
+const SIMPANAN = "ciayu-2";
+const BERKAS = ["./", "style.css", "app.js", "data.js", "acara.json", "gambar/hero.jpg", "gambar/lebar.jpg", "gambar/awan.svg", "vendor/leaflet.js", "vendor/leaflet.css", "manifest.webmanifest", "ikon/192.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(SIMPANAN).then(c => c.addAll(BERKAS)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith("ciayu-") && x !== SIMPANAN).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", e => {

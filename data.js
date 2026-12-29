@@ -318,7 +318,8 @@ const DATA = [
    }
   ],
   "foto": [],
-  "status": "Belum dikonfirmasi ke pengelola"
+  "status": "Belum dikonfirmasi ke pengelola",
+  "ilustrasi": "gambar/karangsong.jpg"
  },
  {
   "id": "biawak",
@@ -341,7 +342,8 @@ const DATA = [
    }
   ],
   "foto": [],
-  "status": "Belum dikonfirmasi ke pengelola"
+  "status": "Belum dikonfirmasi ke pengelola",
+  "ilustrasi": "gambar/biawak.jpg"
  },
  {
   "id": "balongan",
@@ -353,7 +355,7 @@ const DATA = [
   "lon": 108.380379,
   "presisi": "desa",
   "asalKoordinat": "OSM n1308701022",
-  "tiket": "Rp7.500–10.000",
+  "tiket": "Rp12.500, akhir pekan Rp15.000",
   "jam": "24 jam",
   "deskripsi": "Pantai keluarga di pesisir Balongan.",
   "catatan": "Beberapa pantai Indramayu dilaporkan tergerus banjir rob. Cek kondisi terbaru sebelum berangkat.",
@@ -365,6 +367,10 @@ const DATA = [
    {
     "nama": "Detik",
     "url": "https://www.detik.com/jabar/cirebon-raya/d-8012579/ragam-faktor-yang-sebabkan-pantai-di-indramayu-lesu-saat-liburan"
+   },
+   {
+    "nama": "Detik, Jul 2025",
+    "url": "https://www.detik.com/jabar/foto/d-7996982/potret-7-pantai-di-indramayu-buat-liburan-bali-2-hingga-hutan-mangrove"
    }
   ],
   "foto": [],
@@ -469,7 +475,7 @@ const DATA = [
   "lon": 108.323241,
   "presisi": "desa",
   "asalKoordinat": "OSM n1308665543",
-  "tiket": "Rp5.000–10.000",
+  "tiket": "Rp10.000",
   "jam": "07.30–17.00",
   "deskripsi": "Danau berair jernih dengan wahana air yang disewakan.",
   "catatan": "Sewa wahana belum termasuk tiket.",
@@ -477,6 +483,10 @@ const DATA = [
    {
     "nama": "Metro TV",
     "url": "https://www.metrotvnews.com/read/NQAC0oDQ-berwisata-ke-majalengka-ini-10-spot-wisata-yang-viral"
+   },
+   {
+    "nama": "Detik, Jul 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7995883/8-wisata-alam-di-majalengka-kesejukan-di-perbukitan-hingga-pesona-sunset"
    }
   ],
   "foto": [],
@@ -546,14 +556,18 @@ const DATA = [
   "lon": 108.410751,
   "presisi": "titik",
   "asalKoordinat": "OSM r7401914",
-  "tiket": "Rp15.000",
-  "jam": "",
+  "tiket": "Rp17.500, akhir pekan Rp20.000",
+  "jam": "08.00–18.00",
   "deskripsi": "Waduk besar di selatan Kuningan dengan latar perbukitan dan Gunung Ciremai.",
   "catatan": "",
   "sumber": [
    {
     "nama": "Dealls, Mar 2026",
     "url": "https://dealls.com/pengembangan-karir/tempat-wisata-di-kuningan"
+   },
+   {
+    "nama": "Detik, Des 2026",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-8814240/5-wisata-alam-kuningan-paling-hits-buat-libur-nataru"
    }
   ],
   "foto": [
@@ -592,7 +606,8 @@ const DATA = [
    }
   ],
   "foto": [],
-  "status": "Belum dikonfirmasi ke pengelola"
+  "status": "Belum dikonfirmasi ke pengelola",
+  "ilustrasi": "gambar/cicerem.jpg"
  },
  {
   "id": "cipari",
@@ -623,6 +638,765 @@ const DATA = [
     "lurl": ""
    }
   ],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "curug-putri",
+  "nama": "Curug Putri Palutungan",
+  "daerah": "Kuningan",
+  "kategori": "Alam",
+  "alamat": "Desa Cisantana, Kecamatan Cigugur",
+  "lat": -6.959595,
+  "lon": 108.450383,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp20.000, hari libur Rp25.000",
+  "jam": "",
+  "deskripsi": "Air terjun di Bumi Perkemahan Palutungan. Dari hutan pinus, pengunjung menuruni tangga kurang dari 10 menit untuk bermain air.",
+  "catatan": "Sewa tenda sekitar Rp100.000–150.000.",
+  "sumber": [
+   {
+    "nama": "Detik, Des 2026",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-8814240/5-wisata-alam-kuningan-paling-hits-buat-libur-nataru"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "cilengkrang",
+  "nama": "Lembah Cilengkrang",
+  "daerah": "Kuningan",
+  "kategori": "Alam",
+  "alamat": "Desa Pajambon, Kecamatan Kramatmulya",
+  "lat": -6.938244,
+  "lon": 108.456947,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp25.000",
+  "jam": "08.00–16.00",
+  "deskripsi": "Lembah di kaki Gunung Ciremai dengan kolam air panas, sungai, dan curug. Dicapai dengan berjalan kaki 2,3 km, sekitar 40 menit.",
+  "catatan": "Di Curug Cilengkrang pengunjung hanya boleh berfoto.",
+  "sumber": [
+   {
+    "nama": "Detik, Des 2026",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-8814240/5-wisata-alam-kuningan-paling-hits-buat-libur-nataru"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "cipaniis",
+  "nama": "Cipaniis",
+  "daerah": "Kuningan",
+  "kategori": "Alam",
+  "alamat": "Desa Singkup, Kecamatan Pasawahan",
+  "lat": -6.812602,
+  "lon": 108.437967,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp15.000, akhir pekan Rp20.000",
+  "jam": "07.00–17.00",
+  "deskripsi": "Aliran sungai jernih untuk berenang, dekat hutan pinus yang bisa dipakai berkemah.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Des 2026",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-8814240/5-wisata-alam-kuningan-paling-hits-buat-libur-nataru"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "curug-bangkong",
+  "nama": "Curug Bangkong",
+  "daerah": "Kuningan",
+  "kategori": "Alam",
+  "alamat": "Desa Kertawirama, Kecamatan Nusaherang",
+  "lat": -7.01061,
+  "lon": 108.427319,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp10.000",
+  "jam": "08.00–16.00",
+  "deskripsi": "Air terjun setinggi sekitar 23 meter, 300 meter berjalan kaki dari tempat parkir.",
+  "catatan": "Pengunjung tidak boleh masuk ke kolam curug karena arusnya deras.",
+  "sumber": [
+   {
+    "nama": "Detik, Des 2026",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-8814240/5-wisata-alam-kuningan-paling-hits-buat-libur-nataru"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "kebun-raya",
+  "nama": "Kebun Raya Kuningan",
+  "daerah": "Kuningan",
+  "kategori": "Edukasi",
+  "alamat": "Desa Padabeunghar, Kecamatan Pasawahan",
+  "lat": -6.80249,
+  "lon": 108.400427,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp6.000 dewasa, Rp4.000 anak",
+  "jam": "08.00–16.00",
+  "deskripsi": "Kebun konservasi dengan taman mangga, taman bambu, dan rumah kaca.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Mei 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7939938/13-rekomendasi-wisata-kuningan-untuk-liburan-panorama-hingga-telaga-biru"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "woodland",
+  "nama": "Woodland Kuningan",
+  "daerah": "Kuningan",
+  "kategori": "Keluarga",
+  "alamat": "Jl. Ragasakti No. 130, Kecamatan Cilimus",
+  "lat": -6.86599,
+  "lon": 108.472408,
+  "presisi": "titik",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp15.000, akhir pekan Rp20.000",
+  "jam": "08.00–17.00",
+  "deskripsi": "Taman rekreasi keluarga dengan flying fox, sepeda gantung, dan kolam renang.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Mei 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7939938/13-rekomendasi-wisata-kuningan-untuk-liburan-panorama-hingga-telaga-biru"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "balong-dalem",
+  "nama": "Balong Dalem",
+  "daerah": "Kuningan",
+  "kategori": "Alam",
+  "alamat": "Desa Babakanmulya, Kecamatan Jalaksana",
+  "lat": -6.924195,
+  "lon": 108.473156,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp10.000",
+  "jam": "24 jam",
+  "deskripsi": "Kawasan hutan lindung untuk berkemah dan kegiatan luar ruang.",
+  "catatan": "Berkemah Rp20.000 per malam.",
+  "sumber": [
+   {
+    "nama": "Detik, Mei 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7939938/13-rekomendasi-wisata-kuningan-untuk-liburan-panorama-hingga-telaga-biru"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "sukageuri",
+  "nama": "Sukageuri View",
+  "daerah": "Kuningan",
+  "kategori": "Alam",
+  "alamat": "Desa Cisantana, Kecamatan Cigugur",
+  "lat": -6.959595,
+  "lon": 108.450383,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp15.000",
+  "jam": "24 jam",
+  "deskripsi": "Tempat memandang Gunung Ciremai dari ketinggian, dilengkapi area berkemah.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Mei 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7939938/13-rekomendasi-wisata-kuningan-untuk-liburan-panorama-hingga-telaga-biru"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "gunung-hayu",
+  "nama": "Situ Gunung Hayu",
+  "daerah": "Kuningan",
+  "kategori": "Danau",
+  "alamat": "Desa Randobawailir, Kecamatan Mandirancan",
+  "lat": null,
+  "lon": null,
+  "presisi": "belum ada",
+  "asalKoordinat": "",
+  "tiket": "Rp5.000",
+  "jam": "08.00–17.00",
+  "deskripsi": "Danau di tengah suasana desa, dengan perahu bebek yang bisa disewa.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Mei 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7939938/13-rekomendasi-wisata-kuningan-untuk-liburan-panorama-hingga-telaga-biru"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "curug-bungawari",
+  "nama": "Curug Bungawari",
+  "daerah": "Kuningan",
+  "kategori": "Alam",
+  "alamat": "Desa Sagaranten, Kecamatan Ciwaru",
+  "lat": -7.111625,
+  "lon": 108.641073,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp5.000",
+  "jam": "24 jam",
+  "deskripsi": "Air terjun di tengah persawahan, dengan tempat untuk berkemah.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Mei 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7939938/13-rekomendasi-wisata-kuningan-untuk-liburan-panorama-hingga-telaga-biru"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "pamoroan",
+  "nama": "Bukit Pamoroan",
+  "daerah": "Majalengka",
+  "kategori": "Alam",
+  "alamat": "Desa Sedaraja, Kecamatan Cingambul",
+  "lat": -7.028258,
+  "lon": 108.306417,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp10.000",
+  "jam": "",
+  "deskripsi": "Bukit setinggi sekitar 1.000 mdpl untuk melihat sawah bertingkat, matahari terbit, dan lautan awan.",
+  "catatan": "Berkemah Rp15.000 pada hari biasa, Rp20.000 pada akhir pekan.",
+  "sumber": [
+   {
+    "nama": "Detik, Jul 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7995883/8-wisata-alam-di-majalengka-kesejukan-di-perbukitan-hingga-pesona-sunset"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "ciranca",
+  "nama": "Situ Ciranca",
+  "daerah": "Majalengka",
+  "kategori": "Danau",
+  "alamat": "Desa Teja, Kecamatan Rajagaluh",
+  "lat": -6.826197,
+  "lon": 108.34897,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp10.000 dewasa, Rp5.000 anak",
+  "jam": "",
+  "deskripsi": "Danau dengan kolam anak dan bumi perkemahan.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Jul 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7995883/8-wisata-alam-di-majalengka-kesejukan-di-perbukitan-hingga-pesona-sunset"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "ibun-pelangi",
+  "nama": "Curug Ibun Pelangi",
+  "daerah": "Majalengka",
+  "kategori": "Alam",
+  "alamat": "Desa Sukasari Kaler, Kecamatan Argapura",
+  "lat": -6.906632,
+  "lon": 108.313737,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "",
+  "jam": "",
+  "deskripsi": "Air terjun di antara dua tebing tinggi, dicapai lewat ratusan anak tangga dan jembatan gantung.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Jul 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7995883/8-wisata-alam-di-majalengka-kesejukan-di-perbukitan-hingga-pesona-sunset"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "saung-gunung",
+  "nama": "Saung Gunung Beepark",
+  "daerah": "Majalengka",
+  "kategori": "Keluarga",
+  "alamat": "Desa Argalingga, Kecamatan Argapura",
+  "lat": -6.900986,
+  "lon": 108.353258,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "",
+  "jam": "",
+  "deskripsi": "Taman bunga yang dibagi beberapa zona, dengan kebun binatang mini dan area berkemah.",
+  "catatan": "Sumber hanya mencatat tarif berkemah: Rp35.000 dewasa, Rp15.000 anak.",
+  "sumber": [
+   {
+    "nama": "Detik, Jul 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7995883/8-wisata-alam-di-majalengka-kesejukan-di-perbukitan-hingga-pesona-sunset"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "aryakiban",
+  "nama": "Aryakibansland",
+  "daerah": "Majalengka",
+  "kategori": "Keluarga",
+  "alamat": "Desa Rajagaluh Kidul, Kecamatan Rajagaluh",
+  "lat": -6.790601,
+  "lon": 108.34662,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp7.000",
+  "jam": "",
+  "deskripsi": "Kolam renang dan wahana river tubing di tepi sungai.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Jul 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7995883/8-wisata-alam-di-majalengka-kesejukan-di-perbukitan-hingga-pesona-sunset"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "sanghyang-dora",
+  "nama": "Bukit Sanghyang Dora",
+  "daerah": "Majalengka",
+  "kategori": "Alam",
+  "alamat": "Desa Leuwikujang, Kecamatan Leuwimunding",
+  "lat": -6.744926,
+  "lon": 108.346651,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp5.000",
+  "jam": "",
+  "deskripsi": "Bukit pendakian dengan empat pos dan dua tanjakan menuju puncak.",
+  "catatan": "Berkemah Rp10.000.",
+  "sumber": [
+   {
+    "nama": "Detik, Jul 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7995883/8-wisata-alam-di-majalengka-kesejukan-di-perbukitan-hingga-pesona-sunset"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "waterland",
+  "nama": "Cirebon Waterland",
+  "daerah": "Kota Cirebon",
+  "kategori": "Keluarga",
+  "alamat": "Jl. Yos Sudarso No. 1, Lemahwungkuk",
+  "lat": -6.717823,
+  "lon": 108.574136,
+  "presisi": "titik",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp25.000",
+  "jam": "09.00–18.00",
+  "deskripsi": "Taman air di tepi laut dengan restoran berbentuk kapal dan penginapan rumah apung. Dikenal juga sebagai Ade Irma.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Jun 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7978375/12-rekomendasi-tempat-wisata-di-cirebon-untuk-liburan"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "kejawanan",
+  "nama": "Pantai Kejawanan",
+  "daerah": "Kota Cirebon",
+  "kategori": "Pantai",
+  "alamat": "Kompleks Pelabuhan Perikanan Nusantara, Pegambiran",
+  "lat": -6.733102,
+  "lon": 108.58528,
+  "presisi": "titik",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp5.500",
+  "jam": "06.00–18.00",
+  "deskripsi": "Pantai kota dengan pemandangan Laut Jawa, hutan mangrove, dan perahu wisata.",
+  "catatan": "Parkir motor Rp2.000, mobil Rp5.000.",
+  "sumber": [
+   {
+    "nama": "Detik, Des 2024",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7702900/rekomendasi-6-tempat-wisata-dekat-stasiun-kereta-api-prujakan-cirebon"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "kacirebonan",
+  "nama": "Keraton Kacirebonan",
+  "daerah": "Kota Cirebon",
+  "kategori": "Sejarah",
+  "alamat": "Jl. Pulasaren, Pekalipan",
+  "lat": -6.725133,
+  "lon": 108.56538,
+  "presisi": "titik",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp10.000",
+  "jam": "09.00–16.00",
+  "deskripsi": "Keraton dari abad ke-19 dengan koleksi wayang, gamelan, dan benda pusaka.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Des 2024",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7690174/destinasi-4-keraton-di-cirebon-untuk-libur-akhir-tahun"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "sinarrancang",
+  "nama": "Talaga Langit",
+  "daerah": "Kab. Cirebon",
+  "kategori": "Keluarga",
+  "alamat": "Desa Sinarrancang, Kecamatan Mundu",
+  "lat": -6.794369,
+  "lon": 108.571139,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp15.000, akhir pekan Rp20.000",
+  "jam": "08.00–16.00",
+  "deskripsi": "Kolam renang dengan pemandangan alam terbuka, tiga goa, dan taman bunga.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Jun 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7978375/12-rekomendasi-tempat-wisata-di-cirebon-untuk-liburan"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "batu-lawang",
+  "nama": "Batu Lawang",
+  "daerah": "Kab. Cirebon",
+  "kategori": "Alam",
+  "alamat": "Desa Cupang, Kecamatan Gempol",
+  "lat": -6.723367,
+  "lon": 108.381975,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp7.000",
+  "jam": "07.00–17.00",
+  "deskripsi": "Tebing batu setinggi sekitar 50 meter untuk berfoto dan mendaki ringan.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Jun 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7978375/12-rekomendasi-tempat-wisata-di-cirebon-untuk-liburan"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "gronggong",
+  "nama": "Bukit Gronggong",
+  "daerah": "Kab. Cirebon",
+  "kategori": "Alam",
+  "alamat": "Desa Patapan, Kecamatan Beber",
+  "lat": -6.800177,
+  "lon": 108.521666,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Gratis",
+  "jam": "24 jam",
+  "deskripsi": "Tempat menikmati lampu Kota Cirebon pada malam hari dari ketinggian.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Jun 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7978375/12-rekomendasi-tempat-wisata-di-cirebon-untuk-liburan"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "plangon",
+  "nama": "Hutan Kera Plangon",
+  "daerah": "Kab. Cirebon",
+  "kategori": "Religi",
+  "alamat": "Desa Babakan, Kecamatan Sumber",
+  "lat": null,
+  "lon": null,
+  "presisi": "belum ada",
+  "asalKoordinat": "",
+  "tiket": "Rp3.000",
+  "jam": "Mulai 08.00",
+  "deskripsi": "Hutan dengan makam keramat dan kawanan kera liar.",
+  "catatan": "Kera di sini liar. Simpan makanan dan barang kecil.",
+  "sumber": [
+   {
+    "nama": "Detik, Jun 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7978375/12-rekomendasi-tempat-wisata-di-cirebon-untuk-liburan"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "mangrove-mundu",
+  "nama": "Mangrove Kasih Sayang",
+  "daerah": "Kab. Cirebon",
+  "kategori": "Pantai",
+  "alamat": "Desa Mundu Pesisir, Kecamatan Mundu",
+  "lat": -6.756337,
+  "lon": 108.593336,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp2.000",
+  "jam": "",
+  "deskripsi": "Ekowisata mangrove untuk belajar dan berfoto.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Jun 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7978375/12-rekomendasi-tempat-wisata-di-cirebon-untuk-liburan"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "cikalahang",
+  "nama": "Desa Wisata Cikalahang",
+  "daerah": "Kab. Cirebon",
+  "kategori": "Keluarga",
+  "alamat": "Desa Cikalahang, Kecamatan Dukupuntang",
+  "lat": -6.776734,
+  "lon": 108.413654,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp10.000–15.000",
+  "jam": "",
+  "deskripsi": "Desa wisata dengan kuliner ikan bakar, kolam renang, dan pemancingan.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Jun 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-7978375/12-rekomendasi-tempat-wisata-di-cirebon-untuk-liburan"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "tropikana",
+  "nama": "Tropikana Waterpark",
+  "daerah": "Kab. Cirebon",
+  "kategori": "Keluarga",
+  "alamat": "Desa Weru Lor, Kecamatan Weru",
+  "lat": -6.703951,
+  "lon": 108.504921,
+  "presisi": "desa",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "Rp69.000–109.000",
+  "jam": "09.00–18.00",
+  "deskripsi": "Taman air yang dibuka Desember 2023, dengan kolam ombak, kolam arus, dan perosotan.",
+  "catatan": "Akhir pekan dan hari libur buka mulai 08.00. Harga berbeda menurut kelas tiket.",
+  "sumber": [
+   {
+    "nama": "Detik, Sep 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-8132878/rekomendasi-5-wisata-air-populer-di-cirebon-untuk-liburan-keluarga"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "tirta-talun",
+  "nama": "Tirta Talun",
+  "daerah": "Kab. Cirebon",
+  "kategori": "Keluarga",
+  "alamat": "Desa Cirebon Girang, Kecamatan Talun",
+  "lat": null,
+  "lon": null,
+  "presisi": "belum ada",
+  "asalKoordinat": "",
+  "tiket": "Rp15.000 dewasa, Rp10.000 anak",
+  "jam": "",
+  "deskripsi": "Delapan kolam renang, sebagian besar ramah anak, dengan perosotan setinggi 6 meter.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Detik, Sep 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-8132878/rekomendasi-5-wisata-air-populer-di-cirebon-untuk-liburan-keluarga"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "cikomboy",
+  "nama": "Kolam Renang Cikomboy",
+  "daerah": "Kab. Cirebon",
+  "kategori": "Keluarga",
+  "alamat": "Desa Matangaji, Kecamatan Sumber",
+  "lat": null,
+  "lon": null,
+  "presisi": "belum ada",
+  "asalKoordinat": "",
+  "tiket": "Rp5.000",
+  "jam": "07.30–17.00",
+  "deskripsi": "Kolam renang desa dengan air dari sumber mata air.",
+  "catatan": "Anak di bawah dua tahun gratis.",
+  "sumber": [
+   {
+    "nama": "Detik, Sep 2025",
+    "url": "https://www.detik.com/jabar/cirebon-raya/d-8132878/rekomendasi-5-wisata-air-populer-di-cirebon-untuk-liburan-keluarga"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "tirta-ayu",
+  "nama": "Pantai Tirta Ayu",
+  "daerah": "Indramayu",
+  "kategori": "Pantai",
+  "alamat": "Kecamatan Balongan",
+  "lat": null,
+  "lon": null,
+  "presisi": "belum ada",
+  "asalKoordinat": "",
+  "tiket": "",
+  "jam": "",
+  "deskripsi": "Pantai yang paling banyak dikunjungi di Indramayu menurut hitungan dinas pada 2023.",
+  "catatan": "Beberapa pantai Indramayu dilaporkan tergerus banjir rob. Cek kondisi terbaru sebelum berangkat.",
+  "sumber": [
+   {
+    "nama": "Dispara Indramayu",
+    "url": "https://disparaindramayu.id/destinasi-wisata.html"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "glayem",
+  "nama": "Pantai Glayem",
+  "daerah": "Indramayu",
+  "kategori": "Pantai",
+  "alamat": "Kecamatan Juntinyuat",
+  "lat": null,
+  "lon": null,
+  "presisi": "belum ada",
+  "asalKoordinat": "",
+  "tiket": "Rp10.000 dewasa, Rp5.000 anak",
+  "jam": "",
+  "deskripsi": "Pantai untuk bermain air dan menikmati hidangan laut.",
+  "catatan": "Harga tercatat saat musim liburan. Beberapa pantai Indramayu dilaporkan tergerus banjir rob. Cek kondisi terbaru sebelum berangkat.",
+  "sumber": [
+   {
+    "nama": "Detik, Jul 2025",
+    "url": "https://www.detik.com/jabar/foto/d-7996982/potret-7-pantai-di-indramayu-buat-liburan-bali-2-hingga-hutan-mangrove"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "ketapang",
+  "nama": "Pantai Ketapang",
+  "daerah": "Indramayu",
+  "kategori": "Pantai",
+  "alamat": "Kecamatan Juntinyuat",
+  "lat": null,
+  "lon": null,
+  "presisi": "belum ada",
+  "asalKoordinat": "",
+  "tiket": "Rp10.000 dewasa, Rp7.000 anak",
+  "jam": "",
+  "deskripsi": "Pantai sekitar 200 meter dari jalan Lohbener–Cirebon.",
+  "catatan": "Harga tercatat saat musim liburan. Beberapa pantai Indramayu dilaporkan tergerus banjir rob. Cek kondisi terbaru sebelum berangkat.",
+  "sumber": [
+   {
+    "nama": "Detik, Jul 2025",
+    "url": "https://www.detik.com/jabar/foto/d-7996982/potret-7-pantai-di-indramayu-buat-liburan-bali-2-hingga-hutan-mangrove"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "rembat",
+  "nama": "Pantai Rembat",
+  "daerah": "Indramayu",
+  "kategori": "Pantai",
+  "alamat": "Kecamatan Juntinyuat",
+  "lat": null,
+  "lon": null,
+  "presisi": "belum ada",
+  "asalKoordinat": "",
+  "tiket": "",
+  "jam": "",
+  "deskripsi": "Pantai dengan jalan kayu untuk melihat hutan mangrove.",
+  "catatan": "Beberapa pantai Indramayu dilaporkan tergerus banjir rob. Cek kondisi terbaru sebelum berangkat.",
+  "sumber": [
+   {
+    "nama": "Detik, Jul 2025",
+    "url": "https://www.detik.com/jabar/foto/d-7996982/potret-7-pantai-di-indramayu-buat-liburan-bali-2-hingga-hutan-mangrove"
+   }
+  ],
+  "foto": [],
+  "status": "Belum dikonfirmasi ke pengelola"
+ },
+ {
+  "id": "situ-bolang",
+  "nama": "Agrowisata Situ Bolang",
+  "daerah": "Indramayu",
+  "kategori": "Keluarga",
+  "alamat": "Desa Jatisura, Kecamatan Cikedung",
+  "lat": -6.535341,
+  "lon": 108.194684,
+  "presisi": "titik",
+  "asalKoordinat": "Nominatim/OSM",
+  "tiket": "",
+  "jam": "",
+  "deskripsi": "Agrowisata dengan kebun bunga di sekitar situ.",
+  "catatan": "",
+  "sumber": [
+   {
+    "nama": "Dispara Indramayu",
+    "url": "https://disparaindramayu.id/destinasi-wisata.html"
+   }
+  ],
+  "foto": [],
   "status": "Belum dikonfirmasi ke pengelola"
  }
 ];

@@ -4,70 +4,85 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Jelajah Ciayumajakuning</title>
-<meta name="description" content="Peta dan daftar wisata Cirebon, Indramayu, Majalengka, dan Kuningan (Cirebon Raya), lengkap dengan foto, tiket, jam buka, dan rute Google Maps.">
+<meta name="description" content="Peta dan daftar wisata Cirebon, Indramayu, Majalengka, dan Kuningan (Cirebon Raya), lengkap dengan tiket, jam buka, rute Google Maps, dan acara terdekat.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="ikon/192.png">
 <link rel="apple-touch-icon" href="ikon/180.png">
 <meta name="apple-mobile-web-app-title" content="Jelajah Ciayu">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-  <a class="logo" href="#beranda"><svg viewBox="0 0 40 28" aria-hidden="true"><path d="M2 24C2 15 9 14 11 16c0-9 13-12 16-3 6-3 11 2 11 11z" fill="#123f7c"/><path d="M9 24c0-5 4-6 6-4 1-6 9-6 10 0 4-2 7 1 7 4z" fill="#8cc3ea"/></svg>Jelajah Ciayu</a>
+  <a class="logo" href="#beranda"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="22" cy="9" r="4.500" fill="#f0a24a"/><path d="M2 21L12 7l4.500 6 2-2L30 21z" fill="currentColor"/><path d="M2 26a4 4 0 014-4 5 5 0 019-1 5 5 0 019 1 4 4 0 016 4z" fill="#8cc3e6"/></svg>Jelajah Ciayu</a>
   <nav aria-label="Menu utama">
-    <a href="#beranda"><svg viewBox="0 0 24 24"><path d="m4 11 8-7 8 7v9h-5v-6H9v6H4z"/></svg>Jelajah</a>
-    <a href="#peta"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></svg>Peta</a>
-    <a href="#rencana"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Rencana <b id="jml"></b></a>
+    <a href="#beranda"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5.500v-6h-5v6H4z"/></svg></span>Beranda</a>
+    <a href="#daftar"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="9" rx="1.500"/><rect x="13" y="4" width="7" height="5" rx="1.500"/><rect x="4" y="15" width="7" height="5" rx="1.500"/><rect x="13" y="11" width="7" height="9" rx="1.500"/></svg></span>Daftar</a>
+    <a href="#acara"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.500" width="16" height="14.500" rx="2.500"/><path d="M4 10.500h16M8.500 3.500v4M15.500 3.500v4M8 14.500h3"/></svg></span>Acara</a>
+    <a href="#peta"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3.500 6.500v13L9 17l6 3 5.500-2.500v-13L15 7z"/><path d="M9 4v13M15 7v13"/></svg></span>Peta</a>
+    <a href="#rencana"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18.500" r="2.500"/><circle cx="18" cy="5.500" r="2.500"/><path d="M8.500 18.500H16a3.300 3.300 0 000-6.500H8a3.300 3.300 0 010-6.500h7.500"/></svg><b id=jml></b></span>Rencana</a>
   </nav>
 </header>
 
 <main id="beranda">
   <section class="hero">
-    <svg class="gambar" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-      <defs>
-        <linearGradient id="langit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b5fa8"/><stop offset="1" stop-color="#a9d6f2"/></linearGradient>
-        <linearGradient id="gn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c6cb0"/><stop offset="1" stop-color="#174b8c"/></linearGradient>
-        <g id="awan"><path d="M0 90C0 40 50 30 70 50 75-10 165-20 185 35 215 5 275 25 270 70 300 60 320 75 330 90z" fill="#fff"/><path d="M22 90c0-32 38-38 54-20C82 18 156 8 172 56c26-24 72-8 72 34z" fill="#bfe0f5"/><path d="M48 90c0-18 26-22 38-8 6-36 58-44 70-6 18-16 50-6 50 14z" fill="#6fb0e0"/><path d="M80 90c2-26 48-30 56 0z" fill="#2f77bd"/></g>
-      </defs>
-      <rect width="1440" height="560" fill="url(#langit)"/>
-      <circle cx="1130" cy="190" r="62" fill="#ffd27a"/>
-      <use class="awanatas" href="#awan" transform="translate(730 50) scale(.55)" opacity=".85"/><use href="#awan" transform="translate(1180 60) scale(.6)" opacity=".85"/>
-      <path d="M560 470C700 420 800 250 880 172q14-10 26 2 12 8 26-4 14-8 26 8c84 100 200 240 360 292z" fill="url(#gn)"/>
-      <path d="M880 172q14-10 26 2 12 8 26-4 14-8 26 8c84 100 200 240 360 292H1010c-30-90-10-150-60-210-20-28-30-60-70-88z" fill="#123f7c" opacity=".55"/>
-      <use href="#awan" transform="translate(640 290) scale(1.05)"/><use href="#awan" transform="translate(1080 300) scale(1.2)"/>
-      <path d="M0 450C240 380 460 430 700 440s480-60 740-10v130H0z" fill="#2f8f63"/>
-      <path d="M0 480c260-50 520-10 760 0s460-30 680-10v90H0z" fill="#237a53"/><path d="M0 510c280-34 560-4 800 0s440-16 640-6v56H0z" fill="#186344"/>
-      <g fill="none" stroke="#8fd0a4" stroke-width="3" opacity=".6"><path d="M0 470c250-60 480-20 740-10"/><path d="M700 494c260 8 480-20 740-8"/></g>
-      <path d="M930 520c60-14 340-20 510-6v46H900z" fill="#4aa3d8"/><path d="M1010 532h120m60 10h150" stroke="#cbe9f8" stroke-width="4" stroke-linecap="round"/>
-    </svg>
+    <picture><source media="(max-width:760px)" srcset="gambar/hero.jpg"><img class="gambar" src="gambar/lebar.jpg" alt="Ilustrasi pejalan memandang terasering dan Gunung Ciremai"></picture>
     <div class="isi">
-      <h1>Dari keraton sampai kaki Ciremai</h1>
-      <p>20 tempat wisata di Cirebon, Indramayu, Majalengka, dan Kuningan, lengkap dengan peta dan rutenya.</p>
-      <label class="cari"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 5 5"/></svg><input id="q" type="search" placeholder="Cari tempat wisata" aria-label="Cari tempat wisata"></label>
+      <h1>Mau ke pantai atau ke gunung?</h1>
+      <p><span id="jumlahtempat"></span> tempat di Cirebon, Indramayu, Majalengka, dan Kuningan, lengkap dengan peta, harga tiket, dan acara terbarunya.</p>
     </div>
+    <i class="awan"></i>
   </section>
-  <section class="band">
-    <div class="saring"><div class="chips" id="kat" role="group" aria-label="Kategori"></div>
-      <label class="pilih">Daerah <select id="daerah"><option value="">Semua daerah</option></select></label></div>
+  <div class="lebar">
+    <form class="cari" id="caridepan" role="search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.500 4.500"/></svg><input name="q" type="search" placeholder="Cari keraton, telaga, pantai" aria-label="Cari tempat wisata"><button aria-label="Cari"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 5.500L16 12l-6.500 6.500"/></svg></button></form>
+    <section id="acaradepan" hidden><div class="judul"><h2>Acara terdekat</h2><a href="#acara" id="semuaacara"></a></div><div class="gulung acaragrid" id="acaradekat"></div></section>
+    <section><div class="judul"><h2>Pilih daerah</h2></div><div class="daerahgrid"><button data-pilihdaerah="Cirebon"><img src="gambar/kasepuhan.jpg" alt="" width="92" height="108"><span><strong>Cirebon</strong><small></small></span></button><button data-pilihdaerah="Indramayu"><img src="gambar/biawak.jpg" alt="" width="92" height="108" style="object-position:50% 45%"><span><strong>Indramayu</strong><small></small></span></button><button data-pilihdaerah="Majalengka"><img src="gambar/panyaweuyan.jpg" alt="" width="92" height="108"><span><strong>Majalengka</strong><small></small></span></button><button data-pilihdaerah="Kuningan"><img src="gambar/darma.jpg" alt="" width="92" height="108"><span><strong>Kuningan</strong><small></small></span></button></div></section>
+    <section><div class="judul"><h2>Di kaki Ciremai</h2><button class="taut" data-pilihkat="Alam">Lihat semua</button></div><div class="gulung kartugrid" id="gunung"></div></section>
+    <section><div class="judul"><h2>Dekat laut</h2><button class="taut" data-pilihkat="Pantai">Lihat semua</button></div><div class="gulung kartugrid" id="laut"></div></section>
+  </div>
+</main>
+
+<main id="daftar" hidden>
+  <div class="lebar">
+    <h1>Semua tempat</h1>
+    <label class="cari polos"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.500 4.500"/></svg><input id="q" type="search" placeholder="Nama tempat" aria-label="Cari tempat"></label>
+    <div class="chips" id="kat" role="group" aria-label="Kategori"></div>
+    <div class="tab" id="daerah" role="group" aria-label="Daerah"></div>
     <p id="hitung" role="status"></p>
     <div class="grid" id="grid"></div>
-  </section>
+    <section id="tanpafoto" hidden><h2>Belum ada foto</h2><ul class="baristeks" id="gridteks"></ul></section>
+  </div>
+</main>
+
+<main id="acara" hidden>
+  <div class="lebar sempit">
+    <h1>Acara</h1>
+    <p class="ket" id="diperbarui"></p>
+    <div class="hari" id="hari" role="group" aria-label="Pilih tanggal"></div>
+    <div class="tab" id="acaradaerah" role="group" aria-label="Daerah acara"></div>
+    <div class="judul"><h2 id="judulacara" aria-live="polite"></h2><button class="taut" id="semuatanggal" hidden>Semua tanggal</button></div>
+    <ul id="isiacara"></ul>
+  </div>
 </main>
 
 <main id="peta" hidden>
-  <div class="petawadah"><div id="map" aria-label="Peta semua lokasi wisata"></div><p class="legenda">Tepi merah putus-putus: letak perkiraan di tingkat desa</p></div>
-  <aside id="daftarpeta"></aside>
+  <h1 class="tersembunyi">Peta wisata</h1>
+  <div class="petawadah"><div class="chips" id="wilayahpeta" role="group" aria-label="Wilayah peta"></div><div id="map" aria-label="Peta lokasi wisata"></div><p class="legenda" id="legenda"></p></div>
+  <aside id="daftarpeta" aria-label="Tempat di peta"></aside>
 </main>
 
-<main id="rencana" hidden><section class="band sempit"><h2>Rencana perjalanan</h2><div id="isirencana"></div></section></main>
+<main id="rencana" hidden>
+  <section class="kepala"><div class="lebar sempit"><h1>Rencana saya</h1><p id="ringkas"></p></div><i class="awan"></i></section>
+  <div class="lebar sempit" id="isirencana"></div>
+</main>
 
-<footer><div id="pasang" hidden><button class="tombol dua" id="tombolpasang" hidden>Pasang di ponsel</button><p id="carapasang" hidden>Pasang di iPhone: buka di Safari, tekan tombol Bagikan, lalu pilih <strong>Tambah ke Layar Utama</strong>.</p></div><p>Harga dan jam buka dirangkum dari pemberitaan dan <strong>belum dikonfirmasi ke pengelola</strong>. Pastikan lagi sebelum berangkat.</p><p>Foto dari Wikimedia Commons, kredit tercantum di setiap foto. Data peta © kontributor OpenStreetMap.</p></footer>
+<footer><div id="pasang" hidden><button class="tombol dua" id="tombolpasang" hidden>Pasang di ponsel</button><p id="carapasang" hidden>Pasang di iPhone: buka di Safari, tekan tombol Bagikan, lalu pilih <strong>Tambah ke Layar Utama</strong>.</p></div><p>Harga dan jam buka dirangkum dari pemberitaan dan <strong>belum dikonfirmasi ke pengelola</strong>. Pastikan lagi sebelum berangkat.</p><p>Acara dikumpulkan otomatis dari situs agenda dan media. Pastikan ke penyelenggara sebelum datang.</p><p>Foto dari Wikimedia Commons, kredit tercantum di setiap foto. Gambar bertanda ilustrasi bukan foto lokasi. Data peta © kontributor OpenStreetMap.</p></footer>
 
 <dialog id="detail" aria-labelledby="judul"></dialog>
+<svg hidden><defs><symbol id="i-simpan" viewBox="0 0 24 24"><path d="M6.500 4h11v16L12 15.500 6.500 20z"/></symbol><symbol id="i-luar" viewBox="0 0 24 24"><path d="M10 5H5v14h14v-5M14 4.500h5.500V10M19 5l-8 8"/></symbol><symbol id="i-tiket" viewBox="0 0 24 24"><path d="M4 7h16v3.500a1.800 1.800 0 000 3.500V17H4v-3a1.800 1.800 0 000-3.500z"/><path d="M14 7v10" stroke-dasharray="2 2"/></symbol><symbol id="i-jam" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7.500V12l3 2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.500-6-6.500-11a6.500 6.500 0 0113 0c0 5-6.500 11-6.500 11z"/><circle cx="12" cy="10" r="2.300"/></symbol><symbol id="i-naik" viewBox="0 0 24 24"><path d="M6 14.500L12 8.500l6 6"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6.500 6.500l11 11M17.500 6.500l-11 11"/></symbol><symbol id="i-rute" viewBox="0 0 24 24"><circle cx="6" cy="18.500" r="2.500"/><circle cx="18" cy="5.500" r="2.500"/><path d="M8.500 18.500H16a3.300 3.300 0 000-6.500H8a3.300 3.300 0 010-6.500h7.500"/></symbol></defs></svg>
 <script src="vendor/leaflet.js"></script>
 <script src="data.js"></script>
 <script src="app.js"></script>
