@@ -54,10 +54,10 @@ select{min-height:44px;border:1px solid var(--garis);border-radius:12px;padding:
 .simpan[aria-pressed=true] svg{fill:var(--merah);stroke:var(--merah)}
 .kosong{padding:40px 24px;background:var(--muda);border-radius:18px;display:grid;gap:14px;justify-items:start}
 
-#peta{display:grid;grid-template-columns:minmax(0,1fr) 380px;height:calc(100dvh - 64px)}
-.petawadah{position:relative}
-.legenda{position:absolute;top:10px;right:10px;max-width:230px;background:#fff;border-radius:12px;padding:6px 12px;font-size:13px;z-index:1;box-shadow:0 2px 8px #0d2c5640}
-#map{height:100%;background:var(--muda);z-index:0}
+#peta{display:grid;grid-template-columns:minmax(0,1fr) 380px;height:calc(100vh - 64px);height:calc(100dvh - 64px)}
+.petawadah{display:flex;flex-direction:column}
+.legenda{order:-1;padding:6px 16px;font-size:13px;background:var(--muda)}
+#map{flex:1;background:var(--muda);z-index:0}
 #daftarpeta{overflow:auto;padding:12px;border-left:1px solid var(--garis)}
 .baris{display:flex;gap:12px;align-items:center;width:100%;padding:8px;border:0;border-radius:14px;background:none;text-align:left}
 .baris:hover,.baris.aktif{background:var(--muda)}
@@ -68,9 +68,11 @@ select{min-height:44px;border:1px solid var(--garis);border-radius:12px;padding:
 .pin{border-radius:50%;overflow:hidden;border:3px solid #fff;box-shadow:0 2px 8px #0d2c5680;background:var(--biru)}
 .pin img,.pin svg{width:100%!important;height:100%!important;object-fit:cover}
 .pin.desa{border-style:dashed;border-color:var(--merah)}
+.leaflet-touch .leaflet-bar a,.leaflet-bar a{width:44px;height:44px;line-height:44px}
+.kunci{overflow:hidden}
 .leaflet-container{font:14px/1.4 "Plus Jakarta Sans",system-ui,sans-serif}
 
-dialog{border:0;padding:0;width:min(960px,100vw);max-width:none;max-height:92dvh;border-radius:24px;color:var(--ink);background:#fff;overflow:auto;overscroll-behavior:contain}
+dialog{border:0;padding:0;width:min(960px,100vw);max-width:none;max-height:92vh;max-height:92dvh;border-radius:24px;color:var(--ink);background:#fff;overflow:auto;overscroll-behavior:contain}
 dialog::backdrop{background:#0b1f3bb3}
 .galeri{position:relative}
 .geser{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}
@@ -110,14 +112,27 @@ footer{background:var(--biru);color:#fff;padding:32px max(5vw,16px);display:grid
   .saring{flex-direction:column;align-items:stretch;gap:12px}
   .chips{margin:0 -16px;padding:4px 16px}
   .pilih{display:flex;align-items:center;gap:10px}.pilih select{flex:1}
-  #peta{height:calc(100dvh - 114px - env(safe-area-inset-bottom));grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+  #peta{height:calc(100vh - 114px);height:calc(100dvh - 114px - env(safe-area-inset-bottom));grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
   #daftarpeta{display:flex;gap:8px;overflow-x:auto;border:0;scroll-snap-type:x mandatory}
   #daftarpeta .baris{flex:0 0 min(290px,82vw);scroll-snap-align:center;border:1px solid var(--garis)}
   .peta-aktif footer{display:none}
-  dialog{width:100vw;margin:auto 0 0;border-radius:24px 24px 0 0;max-height:94dvh}
+  dialog{width:100vw;margin:auto 0 0;border-radius:24px 24px 0 0;max-height:94vh;max-height:94dvh}
   .geser .foto{aspect-ratio:4/3}
   .badan{grid-template-columns:minmax(0,1fr);padding:20px 16px 28px}
   figcaption{padding:8px 16px}
   ol .baris .foto{width:56px}
+}
+@media(max-width:380px){
+  nav{padding-left:6px;padding-right:6px}
+  nav a{padding:0 4px;gap:4px;flex:1 1 auto}
+  nav svg{width:18px;height:18px}
+  .cari{padding:0 14px}
+}
+/* Ponsel posisi mendatar */
+@media(max-height:500px) and (orientation:landscape){
+  .geser .foto{aspect-ratio:auto;height:55vh}
+  #peta{grid-template-columns:minmax(0,1fr) 290px;grid-template-rows:minmax(0,1fr)}
+  #daftarpeta{display:block;overflow:auto;border-left:1px solid var(--garis)}
+  #daftarpeta .baris{border:0}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

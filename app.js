@@ -47,10 +47,17 @@ const detail = id => {
   <p class="sumber">${esc(d.status)}. Rujukan: ${d.sumber.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nama)}</a>`).join(", ")}</p></div>
   <div class="gmaps"><iframe title="Google Maps ${esc(d.nama)}" src="https://www.google.com/maps?q=${encodeURIComponent(tempat(d))}&hl=id&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
   <div class="aksi"><a class="tombol" href="${gmaps(d)}" target="_blank" rel="noopener">Buka di Google Maps</a><button class="tombol dua" data-simpan="${d.id}" data-teks aria-pressed="${rencana.includes(d.id)}">${rencana.includes(d.id) ? "Hapus dari rencana" : "Simpan ke rencana"}</button></div></div></div>`;
-  if (!$("#detail").open) $("#detail").showModal();
+  // Satu entri riwayat, supaya tombol kembali ponsel menutup detail, bukan keluar dari website
+  if (!$("#detail").open) { $("#detail").showModal(); history.pushState({detail: 1}, ""); document.documentElement.classList.add("kunci"); }
   $("#detail").scrollTop = 0;
 };
-$("#detail").onclose = () => { $("#detail").innerHTML = ""; };
+$("#detail").onclose = () => {
+  $("#detail").innerHTML = "";
+  document.documentElement.classList.remove("kunci");
+  if (history.state?.detail) history.back();
+};
+addEventListener("popstate", () => { if (!history.state?.detail && $("#detail").open) $("#detail").close(); });
+if (history.state?.detail) history.replaceState(null, "");
 
 // Peta semua lokasi
 let map;
