@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Jelajah Ciayumajakuning</title>
 <meta name="description" content="Peta dan daftar wisata Cirebon, Indramayu, Majalengka, dan Kuningan (Cirebon Raya), lengkap dengan foto, tiket, jam buka, dan rute Google Maps.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="ikon/192.png">
+<link rel="apple-touch-icon" href="ikon/180.png">
+<meta name="apple-mobile-web-app-title" content="Jelajah Ciayu">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
 <link rel="stylesheet" href="vendor/leaflet.css">
@@ -60,7 +65,7 @@
 
 <main id="rencana" hidden><section class="band sempit"><h2>Rencana perjalanan</h2><div id="isirencana"></div></section></main>
 
-<footer><p>Harga dan jam buka dirangkum dari pemberitaan dan <strong>belum dikonfirmasi ke pengelola</strong>. Pastikan lagi sebelum berangkat.</p><p>Foto dari Wikimedia Commons, kredit tercantum di setiap foto. Data peta © kontributor OpenStreetMap.</p></footer>
+<footer><div id="pasang" hidden><button class="tombol dua" id="tombolpasang" hidden>Pasang di ponsel</button><p id="carapasang" hidden>Pasang di iPhone: buka di Safari, tekan tombol Bagikan, lalu pilih <strong>Tambah ke Layar Utama</strong>.</p></div><p>Harga dan jam buka dirangkum dari pemberitaan dan <strong>belum dikonfirmasi ke pengelola</strong>. Pastikan lagi sebelum berangkat.</p><p>Foto dari Wikimedia Commons, kredit tercantum di setiap foto. Data peta © kontributor OpenStreetMap.</p></footer>
 
 <dialog id="detail" aria-labelledby="judul"></dialog>
 <script src="vendor/leaflet.js"></script>

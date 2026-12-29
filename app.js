@@ -119,4 +119,13 @@ const rute = () => {
 };
 addEventListener("hashchange", rute);
 daftar(); segar(); rute();
+
+// Pemasangan ke layar utama
+const terpasang = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+const tampil = el => { $("#pasang").hidden = el.hidden = false; };
+let ajakan;
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); ajakan = e; tampil($("#tombolpasang")); });
+$("#tombolpasang").onclick = async () => { await ajakan?.prompt(); $("#pasang").hidden = true; };
+if (!terpasang && (/iPhone|iPad/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1))) tampil($("#carapasang"));
+if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js").catch(() => {});
 }
