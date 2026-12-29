@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jelajah Ciayumajakuning</title>
+<meta name="description" content="Peta dan daftar wisata Cirebon, Indramayu, Majalengka, dan Kuningan (Cirebon Raya), lengkap dengan foto, tiket, jam buka, dan rute Google Maps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#beranda"><svg viewBox="0 0 40 28" aria-hidden="true"><path d="M2 24C2 15 9 14 11 16c0-9 13-12 16-3 6-3 11 2 11 11z" fill="#123f7c"/><path d="M9 24c0-5 4-6 6-4 1-6 9-6 10 0 4-2 7 1 7 4z" fill="#8cc3ea"/></svg>Jelajah Ciayu</a>
+  <nav aria-label="Menu utama">
+    <a href="#beranda"><svg viewBox="0 0 24 24"><path d="m4 11 8-7 8 7v9h-5v-6H9v6H4z"/></svg>Jelajah</a>
+    <a href="#peta"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></svg>Peta</a>
+    <a href="#rencana"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Rencana <b id="jml"></b></a>
+  </nav>
+</header>
+
+<main id="beranda">
+  <section class="hero">
+    <svg class="gambar" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="langit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b5fa8"/><stop offset="1" stop-color="#a9d6f2"/></linearGradient>
+        <linearGradient id="gn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c6cb0"/><stop offset="1" stop-color="#174b8c"/></linearGradient>
+        <g id="awan"><path d="M0 90C0 40 50 30 70 50 75-10 165-20 185 35 215 5 275 25 270 70 300 60 320 75 330 90z" fill="#fff"/><path d="M22 90c0-32 38-38 54-20C82 18 156 8 172 56c26-24 72-8 72 34z" fill="#bfe0f5"/><path d="M48 90c0-18 26-22 38-8 6-36 58-44 70-6 18-16 50-6 50 14z" fill="#6fb0e0"/><path d="M80 90c2-26 48-30 56 0z" fill="#2f77bd"/></g>
+      </defs>
+      <rect width="1440" height="560" fill="url(#langit)"/>
+      <circle cx="1130" cy="190" r="62" fill="#ffd27a"/>
+      <use class="awanatas" href="#awan" transform="translate(730 50) scale(.55)" opacity=".85"/><use href="#awan" transform="translate(1180 60) scale(.6)" opacity=".85"/>
+      <path d="M560 470C700 420 800 250 880 172q14-10 26 2 12 8 26-4 14-8 26 8c84 100 200 240 360 292z" fill="url(#gn)"/>
+      <path d="M880 172q14-10 26 2 12 8 26-4 14-8 26 8c84 100 200 240 360 292H1010c-30-90-10-150-60-210-20-28-30-60-70-88z" fill="#123f7c" opacity=".55"/>
+      <use href="#awan" transform="translate(640 290) scale(1.05)"/><use href="#awan" transform="translate(1080 300) scale(1.2)"/>
+      <path d="M0 450C240 380 460 430 700 440s480-60 740-10v130H0z" fill="#2f8f63"/>
+      <path d="M0 480c260-50 520-10 760 0s460-30 680-10v90H0z" fill="#237a53"/><path d="M0 510c280-34 560-4 800 0s440-16 640-6v56H0z" fill="#186344"/>
+      <g fill="none" stroke="#8fd0a4" stroke-width="3" opacity=".6"><path d="M0 470c250-60 480-20 740-10"/><path d="M700 494c260 8 480-20 740-8"/></g>
+      <path d="M930 520c60-14 340-20 510-6v46H900z" fill="#4aa3d8"/><path d="M1010 532h120m60 10h150" stroke="#cbe9f8" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <div class="isi">
+      <h1>Dari keraton sampai kaki Ciremai</h1>
+      <p>20 tempat wisata di Cirebon, Indramayu, Majalengka, dan Kuningan, lengkap dengan peta dan rutenya.</p>
+      <label class="cari"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 5 5"/></svg><input id="q" type="search" placeholder="Cari tempat atau kecamatan" aria-label="Cari tempat wisata"></label>
+    </div>
+  </section>
+  <section class="band">
+    <div class="saring"><div class="chips" id="kat" role="group" aria-label="Kategori"></div>
+      <label class="pilih">Daerah <select id="daerah"><option value="">Semua daerah</option></select></label></div>
+    <p id="hitung" role="status"></p>
+    <div class="grid" id="grid"></div>
+  </section>
+</main>
+
+<main id="peta" hidden>
+  <div class="petawadah"><div id="map" aria-label="Peta semua lokasi wisata"></div><p class="legenda">Tepi merah putus-putus: letak perkiraan di tingkat desa</p></div>
+  <aside id="daftarpeta"></aside>
+</main>
+
+<main id="rencana" hidden><section class="band sempit"><h2>Rencana perjalanan</h2><div id="isirencana"></div></section></main>
+
+<footer><p>Harga dan jam buka dirangkum dari pemberitaan dan <strong>belum dikonfirmasi ke pengelola</strong>. Pastikan lagi sebelum berangkat.</p><p>Foto dari Wikimedia Commons, kredit tercantum di setiap foto. Data peta © kontributor OpenStreetMap.</p></footer>
+
+<dialog id="detail" aria-labelledby="judul"></dialog>
+<script src="vendor/leaflet.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
