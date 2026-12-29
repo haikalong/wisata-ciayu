@@ -1,6 +1,57 @@
 {
  "menunggu": [
   {
+   "id": "2026-12-01-gebyar-donor-darah-pmi",
+   "nama": "Gebyar Donor Darah PMI Kabupaten Cirebon",
+   "mulai": "2026-12-01",
+   "selesai": "2027-01-08",
+   "jam": "",
+   "tempat": "Gedung UDD PMI Kabupaten Cirebon",
+   "daerah": "Cirebon",
+   "jenis": "Lainnya",
+   "harga": "",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/gebyar-donor-darah-udd-pmi-kabupaten-cirebon/"
+   },
+   "dicek": "2026-12-29",
+   "alasan": "Data lengkap, tetapi ini layanan donor darah selama sebulan. Perlu keputusan apakah cocok masuk daftar acara."
+  },
+  {
+   "id": "2026-12-11-smara-art-fair",
+   "nama": "Smara Art Fair",
+   "mulai": "2026-12-11",
+   "selesai": "2027-01-11",
+   "jam": "",
+   "tempat": "Metland Smara Hotel, Kertajati",
+   "daerah": "Majalengka",
+   "jenis": "Pameran",
+   "harga": "",
+   "sumber": {
+    "nama": "BeritaSatu",
+    "url": "https://www.beritasatu.com/jabar/3047903/pameran-artsmara-20-tampilkan-potensi-limbah-genting-jadi-karya-seni"
+   },
+   "dicek": "2026-12-29",
+   "alasan": "Halaman sumber tidak bisa dibuka, isinya hanya terbaca dari ringkasan pencarian."
+  },
+  {
+   "id": "2026-12-31-garden-of-stories-2027",
+   "nama": "Garden of Stories 2027",
+   "mulai": "2026-12-31",
+   "selesai": "2026-12-31",
+   "jam": "",
+   "tempat": "Amanta Cafe, Kuningan",
+   "daerah": "Kuningan",
+   "jenis": "Tahun baru",
+   "harga": "",
+   "sumber": {
+    "nama": "Radar Kuningan",
+    "url": "https://radarkuningan.disway.id/kuningan/read/681030/tahun-baru-2027-di-kuningan-panji-sakti-tampil-di-amanta-cafe"
+   },
+   "dicek": "2026-12-29",
+   "alasan": "Halaman sumber tidak bisa dibuka, isinya hanya terbaca dari ringkasan pencarian."
+  },
+  {
    "id": "2026-12-31-malam-tahun-baru-10-band-lokal",
    "nama": "Malam tahun baru 10 band lokal",
    "mulai": "2026-12-31",
@@ -16,6 +67,57 @@
    },
    "dicek": "2026-12-29",
    "alasan": "Halaman sumber menolak dibuka, isinya hanya terbaca dari ringkasan pencarian."
+  },
+  {
+   "id": "2027-01-23-radio-show-reborn-kuningan",
+   "nama": "Radio Show Reborn Kuningan",
+   "mulai": "2027-01-23",
+   "selesai": "2027-01-23",
+   "jam": "14.00",
+   "tempat": "Open Space Gallery, Kuningan",
+   "daerah": "Kuningan",
+   "jenis": "Musik",
+   "harga": "Mulai Rp60.000",
+   "sumber": {
+    "nama": "Infokonser",
+    "url": "https://infokonser.id/konser/radio-show-reborn-kuningan"
+   },
+   "dicek": "2026-12-29",
+   "alasan": "Tanggal dan tempat cocok di dua situs, tetapi menurut ringkasan pencarian halaman tiket Artatix juga menyebut Tasikmalaya. Halaman tiket itu tidak bisa dibuka."
+  },
+  {
+   "id": "2027-01-24-jalan-sehat-ugj-ke-66",
+   "nama": "Jalan Sehat Dies Natalis UGJ ke-66",
+   "mulai": "2027-01-24",
+   "selesai": "2027-01-24",
+   "jam": "",
+   "tempat": "Kampus Utama UGJ, Jl. Pemuda 32",
+   "daerah": "Cirebon",
+   "jenis": "Olahraga",
+   "harga": "Gratis",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/jalan-sehat-dies-natalis-ugj-ke-66/"
+   },
+   "dicek": "2026-12-29",
+   "alasan": "Halaman yang sama memuat dua tahun: 24 Januari 2026 di teks dan 24 Januari 2027 di data acara."
+  },
+  {
+   "id": "2027-01-24-run-ocan-sport-indonesia-2027",
+   "nama": "Run Ocan Sport Indonesia 2027",
+   "mulai": "2027-01-24",
+   "selesai": "2027-01-24",
+   "jam": "",
+   "tempat": "Kantor Ocan Sport Indonesia, Majalengka",
+   "daerah": "Majalengka",
+   "jenis": "Olahraga",
+   "harga": "Mulai Rp100.000",
+   "sumber": {
+    "nama": "Schedules.run",
+    "url": "https://schedules.run/event/run-ocan-sport-indonesia-2027"
+   },
+   "dicek": "2026-12-29",
+   "alasan": "Halaman sumber tidak bisa dibuka, isinya hanya terbaca dari ringkasan pencarian."
   },
   {
    "id": "2027-01-29-ruang-berpesta",
@@ -52,23 +154,6 @@
    "alasan": "Halaman yang sama memuat dua tanggal: 30 Desember 2026 dan 30 Januari 2027."
   },
   {
-   "id": "2027-01-31-pestasic-cirebon",
-   "nama": "Pestasic Cirebon",
-   "mulai": "2027-01-31",
-   "selesai": "2027-01-31",
-   "jam": "",
-   "tempat": "Cirebon, lokasi belum pasti",
-   "daerah": "Cirebon",
-   "jenis": "Musik",
-   "harga": "Mulai Rp50.000",
-   "sumber": {
-    "nama": "Infokonser",
-    "url": "https://infokonser.id/konser/kota/kota-cirebon"
-   },
-   "dicek": "2026-12-29",
-   "alasan": "Lokasi belum pasti."
-  },
-  {
    "id": "2027-04-04-euphoria-life-festival-2027",
    "nama": "Euphoria Life Festival 2027",
    "mulai": "2027-04-04",
@@ -83,7 +168,7 @@
     "url": "https://agendacirebon.com/acara/euphoria-life-festival-2027/"
    },
    "dicek": "2026-12-29",
-   "alasan": "Lokasi belum diumumkan, baru disebut di Cirebon."
+   "alasan": "Lokasi belum diumumkan, baru disebut di Cirebon. JadwalKonser.id menulis festival bernama sama di Bandung pada 17–18 April 2027."
   }
  ],
  "ditolak": []

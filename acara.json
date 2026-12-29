@@ -144,6 +144,54 @@
     "url": "https://agendacirebon.com/acara/royal-rackets-club/"
    },
    "dicek": "2026-12-29"
+  },
+  {
+   "id": "2027-01-17-mat-pilates-x-padel-session",
+   "nama": "Mat Pilates x Padel Session",
+   "mulai": "2027-01-17",
+   "selesai": "2027-01-17",
+   "jam": "08.00",
+   "tempat": "Court & Co, Jl. Suratno 61",
+   "daerah": "Cirebon",
+   "jenis": "Olahraga",
+   "harga": "Rp99.000",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/mat-pilates-x-padel-session/"
+   },
+   "dicek": "2026-12-29"
+  },
+  {
+   "id": "2027-01-23-songlist-festival-2027",
+   "nama": "Songlist Festival 2027",
+   "mulai": "2027-01-23",
+   "selesai": "2027-01-23",
+   "jam": "",
+   "tempat": "Area parkir Grage City Hub",
+   "daerah": "Cirebon",
+   "jenis": "Musik",
+   "harga": "",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/songlist-festival-2027/"
+   },
+   "dicek": "2026-12-29"
+  },
+  {
+   "id": "2027-01-31-pestasic-cirebon",
+   "nama": "Pestasic Cirebon",
+   "mulai": "2027-01-31",
+   "selesai": "2027-01-31",
+   "jam": "16.00",
+   "tempat": "Grage City Hub",
+   "daerah": "Cirebon",
+   "jenis": "Musik",
+   "harga": "Mulai Rp50.000",
+   "sumber": {
+    "nama": "JadwalKonser.id",
+    "url": "https://jadwalkonser.id/event/pestasic-cirebon-ev_mxq6fhg1_vveou"
+   },
+   "dicek": "2026-12-29"
   }
  ]
 }
