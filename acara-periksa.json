@@ -14,7 +14,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/gebyar-donor-darah-udd-pmi-kabupaten-cirebon/"
    },
-   "dicek": "2026-12-30",
+   "dicek": "2026-12-31",
    "alasan": "Data lengkap, tetapi ini layanan donor darah selama sebulan. Perlu keputusan apakah cocok masuk daftar acara."
   },
   {
@@ -82,7 +82,7 @@
     "nama": "Artatix",
     "url": "https://artatix.co.id/event/radio_show_reborn_kuningan"
    },
-   "dicek": "2026-12-30",
+   "dicek": "2026-12-31",
    "alasan": "Halaman tiket resmi menulis tempat di Kabupaten Kuningan, tetapi kalimat penutup dan tagarnya menyebut Tasikmalaya. Kemungkinan salah salin, perlu dipastikan."
   },
   {
@@ -99,7 +99,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/jalan-sehat-dies-natalis-ugj-ke-66/"
    },
-   "dicek": "2026-12-30",
+   "dicek": "2026-12-31",
    "alasan": "Halaman yang sama memuat dua tahun: 24 Januari 2026 di teks dan 24 Januari 2027 di data acara."
   },
   {
@@ -116,7 +116,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/ruang-berpesta/"
    },
-   "dicek": "2026-12-30",
+   "dicek": "2026-12-31",
    "alasan": "Lokasi berbeda: Agenda Cirebon menulis Grage City Hub, Infokonser menulis Grage City Mall."
   },
   {
@@ -133,8 +133,8 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/saturday-with-prima-90s/"
    },
-   "dicek": "2026-12-30",
-   "alasan": "Halaman yang sama memuat dua tanggal: 30 Desember 2026 dan 30 Januari 2027."
+   "dicek": "2026-12-31",
+   "alasan": "Halaman sumber sempat memuat dua tanggal (30 Desember 2026 dan 30 Januari 2027) dan kini ditandai sudah berakhir."
   },
   {
    "id": "2027-04-04-euphoria-life-festival-2027",
@@ -150,7 +150,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/euphoria-life-festival-2027/"
    },
-   "dicek": "2026-12-30",
+   "dicek": "2026-12-31",
    "alasan": "Lokasi belum diumumkan, baru disebut di Cirebon. JadwalKonser.id menulis festival bernama sama di Bandung pada 17–18 April 2027."
   }
  ],
