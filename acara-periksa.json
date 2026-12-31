@@ -14,7 +14,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/gebyar-donor-darah-udd-pmi-kabupaten-cirebon/"
    },
-   "dicek": "2026-12-31",
+   "dicek": "2027-01-01",
    "alasan": "Data lengkap, tetapi ini layanan donor darah selama sebulan. Perlu keputusan apakah cocok masuk daftar acara."
   },
   {
@@ -35,40 +35,6 @@
    "alasan": "Halaman sumber tidak bisa dibuka, isinya hanya terbaca dari ringkasan pencarian."
   },
   {
-   "id": "2026-12-31-cosmic-odyssey",
-   "nama": "Cosmic Odyssey: Journey Beyond Midnight",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "",
-   "tempat": "Hotel Santika Premiere Linggarjati",
-   "daerah": "Kuningan",
-   "jenis": "Tahun baru",
-   "harga": "",
-   "sumber": {
-    "nama": "Radar Cirebon",
-    "url": "https://radarcirebon.disway.id/kuningan/read/236995/tahun-baru-2027-di-kuningan-ini-5-rekomendasi-tempat-wisata-dan-event-seru-beserta-harga-tiketnya"
-   },
-   "dicek": "2026-12-30",
-   "alasan": "Halaman sumber tidak bisa dibuka, isinya hanya terbaca dari ringkasan pencarian."
-  },
-  {
-   "id": "2026-12-31-iconic-starlight",
-   "nama": "Iconic Starlight",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "18.00",
-   "tempat": "The Icon Hotel Kuningan, Cigugur",
-   "daerah": "Kuningan",
-   "jenis": "Tahun baru",
-   "harga": "",
-   "sumber": {
-    "nama": "Kuningan Online",
-    "url": "https://kuninganonline.com/sambut-tahun-baru-2027-the-icon-hotel-kuningan-hadirkan-iconic-starlight-dengan-hiburan-musik-dan-doorprize/"
-   },
-   "dicek": "2026-12-30",
-   "alasan": "Halaman sumber tidak bisa dibuka, isinya hanya terbaca dari ringkasan pencarian."
-  },
-  {
    "id": "2027-01-23-radio-show-reborn-kuningan",
    "nama": "Radio Show Reborn Kuningan",
    "mulai": "2027-01-23",
@@ -82,7 +48,7 @@
     "nama": "Artatix",
     "url": "https://artatix.co.id/event/radio_show_reborn_kuningan"
    },
-   "dicek": "2026-12-31",
+   "dicek": "2027-01-01",
    "alasan": "Halaman tiket resmi menulis tempat di Kabupaten Kuningan, tetapi kalimat penutup dan tagarnya menyebut Tasikmalaya. Kemungkinan salah salin, perlu dipastikan."
   },
   {
@@ -99,7 +65,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/jalan-sehat-dies-natalis-ugj-ke-66/"
    },
-   "dicek": "2026-12-31",
+   "dicek": "2027-01-01",
    "alasan": "Halaman yang sama memuat dua tahun: 24 Januari 2026 di teks dan 24 Januari 2027 di data acara."
   },
   {
@@ -116,7 +82,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/ruang-berpesta/"
    },
-   "dicek": "2026-12-31",
+   "dicek": "2027-01-01",
    "alasan": "Lokasi berbeda: Agenda Cirebon menulis Grage City Hub, Infokonser menulis Grage City Mall."
   },
   {
@@ -150,7 +116,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/euphoria-life-festival-2027/"
    },
-   "dicek": "2026-12-31",
+   "dicek": "2027-01-01",
    "alasan": "Lokasi belum diumumkan, baru disebut di Cirebon. JadwalKonser.id menulis festival bernama sama di Bandung pada 17–18 April 2027."
   }
  ],

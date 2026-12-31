@@ -1,182 +1,6 @@
 {
- "diperbarui": "2026-12-31",
+ "diperbarui": "2027-01-01",
  "acara": [
-  {
-   "id": "2026-12-31-carnival-party-luxton",
-   "nama": "Carnival Party",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "",
-   "tempat": "The Luxton Cirebon, Jl. Kartini 60",
-   "daerah": "Cirebon",
-   "jenis": "Tahun baru",
-   "harga": "",
-   "sumber": {
-    "nama": "Cirebon Bribin",
-    "url": "https://www.cirebonbribin.com/2026/12/daftar-hotel-di-cirebon-yang-gelar.html"
-   },
-   "dicek": "2026-12-31"
-  },
-  {
-   "id": "2026-12-31-countdown-on-the-green",
-   "nama": "Countdown on the Green",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "",
-   "tempat": "Eagle Golf Cirebon",
-   "daerah": "Cirebon",
-   "jenis": "Tahun baru",
-   "harga": "Perlu reservasi",
-   "sumber": {
-    "nama": "Agenda Cirebon",
-    "url": "https://agendacirebon.com/acara/countdown-on-the-green/"
-   },
-   "dicek": "2026-12-31"
-  },
-  {
-   "id": "2026-12-31-garden-of-stories-2027",
-   "nama": "Garden of Stories 2027",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "",
-   "tempat": "Amanta Cafe, Kuningan",
-   "daerah": "Kuningan",
-   "jenis": "Tahun baru",
-   "harga": "",
-   "sumber": {
-    "nama": "Radar Kuningan",
-    "url": "https://radarkuningan.disway.id/kuningan/read/681030/tahun-baru-2027-di-kuningan-panji-sakti-tampil-di-amanta-cafe"
-   },
-   "dicek": "2026-12-29"
-  },
-  {
-   "id": "2026-12-31-gebyar-budaya-nusantara",
-   "nama": "Gebyar Budaya Nusantara",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "19.15",
-   "tempat": "Alun-alun Sangkala Buana, Keraton Kasepuhan",
-   "daerah": "Cirebon",
-   "jenis": "Budaya",
-   "harga": "",
-   "sumber": {
-    "nama": "Agenda Cirebon",
-    "url": "https://agendacirebon.com/acara/gebyar-budaya-nusantara/"
-   },
-   "dicek": "2026-12-31"
-  },
-  {
-   "id": "2026-12-31-glowphoria-new-year-2027",
-   "nama": "Glowphoria New Year 2027",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "18.30",
-   "tempat": "Ono’s Hotel, Jl. Siliwangi 72",
-   "daerah": "Cirebon",
-   "jenis": "Tahun baru",
-   "harga": "Gratis",
-   "sumber": {
-    "nama": "Agenda Cirebon",
-    "url": "https://agendacirebon.com/acara/grill-and-thrill-glowphoria-new-year-2027-vol-2-at-onos-hotel-cirebon/"
-   },
-   "dicek": "2026-12-31"
-  },
-  {
-   "id": "2026-12-31-malam-tahun-baru-10-band-lokal",
-   "nama": "Malam tahun baru 10 band lokal",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "",
-   "tempat": "Metland Smara Hotel, Kertajati",
-   "daerah": "Majalengka",
-   "jenis": "Musik",
-   "harga": "",
-   "sumber": {
-    "nama": "Fokus Jabar",
-    "url": "https://fokusjabar.id/2026/12/29/10-band-lokal-siap-guncang-malam-tahun-baru-2027-di-kertajati/"
-   },
-   "dicek": "2026-12-29"
-  },
-  {
-   "id": "2026-12-31-betawi-tempo-doeloe-batiqa",
-   "nama": "Malam Tahun Baru Betawi Tempo Doeloe",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "",
-   "tempat": "BATIQA Hotel Cirebon, Jl. Dr. Cipto Mangunkusumo 99",
-   "daerah": "Cirebon",
-   "jenis": "Tahun baru",
-   "harga": "Rp209.900",
-   "sumber": {
-    "nama": "Cirebon Bribin",
-    "url": "https://www.cirebonbribin.com/2026/12/daftar-hotel-di-cirebon-yang-gelar.html"
-   },
-   "dicek": "2026-12-31"
-  },
-  {
-   "id": "2026-12-31-new-years-happiness",
-   "nama": "New Year’s Happiness",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "",
-   "tempat": "Grage Grand Business Hotel, Jl. Kartini 7",
-   "daerah": "Cirebon",
-   "jenis": "Tahun baru",
-   "harga": "Rp185.000",
-   "sumber": {
-    "nama": "Cirebon Bribin",
-    "url": "https://www.cirebonbribin.com/2026/12/daftar-hotel-di-cirebon-yang-gelar.html"
-   },
-   "dicek": "2026-12-31"
-  },
-  {
-   "id": "2026-12-31-pasar-malam-aston",
-   "nama": "Pasar Malam Aston",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "19.00",
-   "tempat": "Aston Cirebon, Sapphire Ballroom",
-   "daerah": "Cirebon",
-   "jenis": "Tahun baru",
-   "harga": "Perlu reservasi",
-   "sumber": {
-    "nama": "Agenda Cirebon",
-    "url": "https://agendacirebon.com/acara/pasar-malam-aston-cirebon/"
-   },
-   "dicek": "2026-12-31"
-  },
-  {
-   "id": "2026-12-31-play-it-back",
-   "nama": "Play It Back",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "",
-   "tempat": "Osmosis Cirebon",
-   "daerah": "Cirebon",
-   "jenis": "Musik",
-   "harga": "Perlu reservasi",
-   "sumber": {
-    "nama": "Agenda Cirebon",
-    "url": "https://agendacirebon.com/acara/play-it-back/"
-   },
-   "dicek": "2026-12-31"
-  },
-  {
-   "id": "2026-12-31-sail-into-2027",
-   "nama": "Sail Into 2027",
-   "mulai": "2026-12-31",
-   "selesai": "2026-12-31",
-   "jam": "",
-   "tempat": "Metland Hotel Cirebon, Jl. Siliwangi 61",
-   "daerah": "Cirebon",
-   "jenis": "Tahun baru",
-   "harga": "Rp270.000",
-   "sumber": {
-    "nama": "Cirebon Bribin",
-    "url": "https://www.cirebonbribin.com/2026/12/daftar-hotel-di-cirebon-yang-gelar.html"
-   },
-   "dicek": "2026-12-31"
-  },
   {
    "id": "2027-01-08-festival-satset-lemahabang",
    "nama": "Festival Satset Lemahabang",
@@ -191,7 +15,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/festival-satset-lemahabang/"
    },
-   "dicek": "2026-12-31"
+   "dicek": "2027-01-01"
   },
   {
    "id": "2027-01-10-mcdonalds-kartini-fun-run-5k",
@@ -207,7 +31,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/mcdonalds-kartini-fun-run-5k/"
    },
-   "dicek": "2026-12-31"
+   "dicek": "2027-01-01"
   },
   {
    "id": "2027-01-10-yoga-bersama-coach-marina",
@@ -223,7 +47,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/yoga-with-coach-marina/"
    },
-   "dicek": "2026-12-31"
+   "dicek": "2027-01-01"
   },
   {
    "id": "2027-01-15-royal-rackets-club",
@@ -239,7 +63,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/royal-rackets-club/"
    },
-   "dicek": "2026-12-31"
+   "dicek": "2027-01-01"
   },
   {
    "id": "2027-01-17-mat-pilates-x-padel-session",
@@ -255,7 +79,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/mat-pilates-x-padel-session/"
    },
-   "dicek": "2026-12-31"
+   "dicek": "2027-01-01"
   },
   {
    "id": "2027-01-23-songlist-festival-2027",
@@ -271,7 +95,7 @@
     "nama": "Agenda Cirebon",
     "url": "https://agendacirebon.com/acara/songlist-festival-2027/"
    },
-   "dicek": "2026-12-31"
+   "dicek": "2027-01-01"
   },
   {
    "id": "2027-01-24-run-ocan-sport-indonesia-2027",
@@ -298,12 +122,28 @@
    "tempat": "Grage City Hub",
    "daerah": "Cirebon",
    "jenis": "Musik",
-   "harga": "Mulai Rp180.000",
+   "harga": "",
    "sumber": {
     "nama": "JadwalKonser.id",
     "url": "https://jadwalkonser.id/event/pestasic-cirebon-ev_mxq6fhg1_vveou"
    },
    "dicek": "2026-12-31"
+  },
+  {
+   "id": "2027-01-31-the-2nd-ulonniversary",
+   "nama": "The 2nd Ulonniversary",
+   "mulai": "2027-01-31",
+   "selesai": "2027-01-31",
+   "jam": "",
+   "tempat": "Ulon Signature Tuparev",
+   "daerah": "Cirebon",
+   "jenis": "Musik",
+   "harga": "Rp75.000",
+   "sumber": {
+    "nama": "Agenda Cirebon",
+    "url": "https://agendacirebon.com/acara/the2nd-ulonniversary/"
+   },
+   "dicek": "2027-01-01"
   }
  ]
 }
